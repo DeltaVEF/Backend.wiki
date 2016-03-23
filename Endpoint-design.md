@@ -5,6 +5,7 @@ The application knows two different concepts: rooms and markers. The data for th
 * `room/join/:room_id` is a POST request and can return an `HTTP-code` of **200 OK** when the user is allowed to do so with the provided information. When the data is incorrect, the API will return an `HTTP-code` of **403 Forbidden**.
 * `room/create` is a POST request and can return an `HTTP-code` of **201 Created** when the user is allowed to do so. When the user is not allowed to do so or any data is incorrect, the API will return an `HTTP-code` of **400 Bad request**.
 * `room/data/:room_id` is a GET request and can return an `HTTP-code` of **200 OK** when the data is found of the room with that specific ID. When the room is not found, the API will return an `HTTP-code` of **404 Not found**.
+* TODO: EDIT META-DATA OF ROOM
 
 ###Markers
 
