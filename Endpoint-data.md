@@ -22,7 +22,16 @@ RETURNS
         "code": "8UWKXXHR13",
         "startDate": "2016-4-20 14:04 GMT+0200",
         "endDate": null,
-        "markers": []
+        "markers": [{
+            "_id": "HCTA0P60ZI",
+            "timestamp": "2016-4-20 14:50 GTM+0200",
+            "text": "",
+            "author": {
+                "_id": "48E65Z86MV",
+                "firstName": "John",
+                "lastName": "Doe"
+            }
+        }]
     }
 }
 ```
