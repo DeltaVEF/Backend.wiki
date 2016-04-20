@@ -43,3 +43,25 @@ RETURNS
     "code": <code>
 }
 ```
+
+###Markers
+
+`POST rooms/:room_id/markers`
+
+```
+{ }
+```
+
+`PUT rooms/:room_id/markers/:marker_id`
+
+```
+{
+    "text": <text>
+}
+```
+
+`DELETE rooms/:room_id/markers/:marker_id`
+
+```
+{ }
+```
