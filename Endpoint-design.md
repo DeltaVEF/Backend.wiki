@@ -13,6 +13,7 @@ The API has a few default status codes that can be returned.
 * `POST rooms` is used to create a new room
 * `GET rooms/:room_id` is used to request the details of a given room
 * `PUT rooms/:room_id` is used to update the details of a given room
+* `PUT rooms/:room_id/close` is used to close the room
 * `POST rooms/:room_id/join` is used to join a given room
 
 ###Markers
